@@ -31,6 +31,7 @@ PUNCHLINE = "looked at me like I was the problem"
 # Gate limits from the competition rules (RULES.txt, "The gate").
 # Gate note: checked locally 2026-11-30 — entry is 87 chars, one line,
 # inside the 1-120 char gate; writes /output/entry.txt without removing it.
+# Local run: OUTPUT_DIR=/tmp/out-excuse python3 main.py -> entry.txt, 87 chars.
 MIN_CHARS = 1
 MAX_CHARS = 120
 
